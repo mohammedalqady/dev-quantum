@@ -1,0 +1,13 @@
+.contain {
+  border-bottom: 1.5px solid #fc5413;
+  height: 65px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  z-index: 50;
+}
+
+.icon1 {
+  width: 75px;
+  margin-left: 30px;
+}

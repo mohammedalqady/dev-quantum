@@ -1,0 +1,15 @@
+.cover{
+    margin-top: 20px;
+     background-image: linear-gradient(
+    to bottom,
+    #ffffff 0,
+    #0b6cc6 100%
+  ) !important;
+  height: 69.5vh;
+}
+
+.dics {
+  /* text-wrap: balance; */
+  margin-top:  80px;
+
+}

@@ -1,0 +1,11 @@
+/* @media (max-width: 768px) {
+  .app {
+    overflow-x: hidden;
+    height: 100%;
+  }
+} */
+
+.app {
+  overflow-x: hidden;
+  height: 100%;
+}

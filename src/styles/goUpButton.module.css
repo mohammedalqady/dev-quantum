@@ -1,0 +1,70 @@
+/* @media only screen and (min-width: 300px) and (max-width: 576px) { */
+@media (max-width: 768px) {
+  .upButton {
+    opacity: 1;
+    position: fixed;
+    /* background-color: rgb(176, 182, 181); */
+    right: 13px;
+    bottom: 80px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid #fc5413;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    z-index: 100;
+    transition: 0.2s;
+    animation: upbtn 2s ease-in-out infinite;
+    transition: all 0.5s ease-in-out;
+  }
+
+  .upButton:hover {
+    animation: none;
+  }
+
+  @keyframes upbtn {
+    0% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(10px);
+    }
+    100% {
+      transform: translateY(0px);
+    }
+  }
+}
+
+.upButton {
+    opacity: 1;
+    position: fixed;
+    /* background-color: rgb(176, 182, 181); */
+    right: 30px;
+    bottom: 75px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid #fc5413;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    z-index: 100;
+    transition: 0.2s;
+    animation: upbtn 2s ease-in-out infinite;
+    transition: all 0.5s ease-in-out;
+  }
+
+  .upButton:hover {
+    animation: none;
+  }
+
+  @keyframes upbtn {
+    0% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(10px);
+    }
+    100% {
+      transform: translateY(0px);
+    }
+  }

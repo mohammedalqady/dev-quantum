@@ -1,0 +1,132 @@
+.cont {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.parent {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 17px;
+  width: 220px;
+  height: 55px;
+  border-radius: 10px;
+  color: #fc5413;
+  background-image: linear-gradient(
+    145deg,
+    #fc55131c 0%,
+    #13fce11f 50%,
+    #fc55131c 100%
+  );
+}
+
+.child:hover {
+  border: 1.5px solid #fc5413;
+}
+
+.imgarrow {
+  width: 12px;
+  margin-left: 15px;
+  margin-top: 3px;
+}
+.imgarrowreverce {
+  width: 12px;
+  margin-top: -2px;
+  margin-left: -25px;
+  margin-right: 8px;
+  transform: rotate(180deg);
+}
+.lin {
+  text-decoration: none;
+  color: #fc5413;
+}
+
+.childNew1,
+.childNew2,
+.childNew3,
+.childNew4,
+.childNew5,
+.childNew6 {
+  position: absolute;
+  left: 240px; /* Position to the right of the parent div */
+  top: 17px; /* Align with the top of the parent */
+  width: 220px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 8px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10; /* Ensure it appears above other elements */
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  transform: translateX(0);
+  opacity: 1;
+}
+.childNew1 {
+  height: 100px;
+}
+.childNew2 {
+  height: 230px;
+}
+.childNew3 {
+  height: 230px;
+}
+.childNew4 {
+  height: 190px;
+}
+.childNew5 {
+  height: 60px;
+}
+.childNew6 {
+  height: 60px;
+}
+.childNew1 > a,
+.childNew2 > a,
+.childNew3 > a,
+.childNew4 > a,
+.childNew5 > a,
+.childNew6 > a {
+  padding: 8px;
+  border-bottom: 1px solid #fc5413;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+.childNew1 a,
+.childNew2 a,
+.childNew3 a,
+.childNew4 a,
+.childNew5 a,
+.childNew6 a {
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.childNew1 a:hover,
+.childNew2 a:hover,
+.childNew3 a:hover,
+.childNew4 a:hover,
+.childNew5 a:hover,
+.childNew6 a:hover {
+  background-color: #f5f5f5;
+  margin-right: 10px;
+}
+.disapper {
+  display: none;
+}

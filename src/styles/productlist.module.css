@@ -1,0 +1,169 @@
+.confirm {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(3px);
+}
+
+.confirmCont {
+  background-color: white;
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 550px;
+  width: 90%;
+  transform: scale(0.95);
+  opacity: 0;
+  animation: fadeInModal 0.2s ease-out forwards;
+}
+
+.confirmMessage1,
+.confirmMessage2 {
+  font-size: 18px;
+  color: #fc5413;
+}
+.confirmMessage2 {
+  margin-bottom: 40px;
+}
+
+.confirmButtons {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+}
+
+.confirmYes,
+.confirmNo {
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.2s;
+}
+
+.confirmYes:hover,
+.confirmNo:hover {
+  border: 1px solid #fc5413;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.confirmYes {
+  background-color: #dc3545;
+  color: white;
+}
+
+.confirmNo {
+  background-color: #f1f3f5;
+  color: #333;
+}
+
+@keyframes fadeInModal {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.mainCont {
+  background-image: linear-gradient(
+    45deg,
+    #fc55131c 0%,
+    #13fce11f 50%,
+    #fc55131c 100%
+  );
+  width: 100%;
+  margin-top: 0px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.dachButton,
+.addButton,
+.editButton,
+.deleteButton {
+  background-image: linear-gradient(
+    45deg,
+    #fc55131c 0%,
+    #13fce11f 50%,
+    #fc55131c 100%
+  );
+  color: #fc5413;
+  border: 1px solid #fc5413;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.tit {
+  color: #fc5413;
+  font-style: italic;
+}
+
+.cont {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  /* margin-top: 25px; */
+  margin: auto;
+  max-width: 85%;
+}
+
+.productItem {
+  background-image: linear-gradient(
+    45deg,
+    #fc55131c 0%,
+    #13fce11f 50%,
+    #fc55131c 100%
+  );
+  width: 100%;
+  border: 1.5px solid #fc5413;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.productDetails {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.productImage {
+  width: 60px;
+  height: 60px;
+  border-radius: 4px;
+}
+
+.productName {
+  font-size: 20px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 25px;
+}
+.editIc,
+.deletIc {
+  width: 30px;
+}

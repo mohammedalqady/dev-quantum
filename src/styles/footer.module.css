@@ -1,0 +1,74 @@
+.footerContainer {
+  position: sticky; /* Fixes the footer to the viewport */
+  bottom: 0; /* Aligns it to the bottom of the screen */
+  left: 0;
+  width: 100%; /* Full width of the screen */
+  border-top: 1.5px solid #fc5513;
+  border-radius: 10px 10px 0 0;
+  /* background: linear-gradient(to top, #0983f5 0, #2c4053 100%); */
+  background-color: #ffffff;
+  color: #fc5413; /* Example text color */
+  text-align: center;
+  padding: 10px 0; /* Optional: Adds some vertical padding */
+  z-index: 1000; /* Ensures it stays above other content */
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2); /* Optional: Adds a shadow for depth */
+}
+
+.footercontentmobile {
+  display: none;
+}
+
+.footercontent {
+  color: #fc5413;
+}
+
+/* @media only screen and (min-width: 300px) and (max-width: 576px) { */
+@media (max-width: 768px) {
+  .footerContainer {
+    position: fixed;
+    bottom: 0; /* Aligns it to the bottom of the screen */
+    left: 0;
+    width: 100%; /* Full width of the screen */
+    border-top: 2px solid #fc5413;
+    border-radius: 10px 10px 0 0;
+    /* background-color: rgb(213, 47, 9) !important; */
+    color: #fc5413; /* Example text color */
+    text-align: center;
+    padding: 10px 0; /* Optional: Adds some vertical padding */
+    z-index: 1000; /* Ensures it stays above other content */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .footercontent {
+    display: none;
+  }
+
+  .footercontentmobile {
+    display: flex;
+    /* justify-content: space-around; */
+    justify-content: space-evenly;
+  }
+  .homeicon {
+    width: 37px;
+    transition: all 200ms ease-out;
+  }
+  .locationicon {
+    width: 50px;
+    transition: all 200ms ease-out;
+  }
+  .sectionicon {
+    width: 36px;
+    transition: all 200ms ease-out;
+  }
+  .carticon {
+    width: 33px;
+    height: 35px;
+    margin-top: 3px;
+    transition: all 200ms ease-out;
+  }
+  .loginicon {
+    width: 48px;
+    margin-top: 3px;
+    transition: all 200ms ease-out;
+  }
+}

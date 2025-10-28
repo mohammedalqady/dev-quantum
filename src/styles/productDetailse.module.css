@@ -1,0 +1,145 @@
+.mainCont {
+  background-image: linear-gradient(
+    45deg,
+    #fc55131c 0%,
+    #13fce11f 50%,
+    #fc55131c 100%
+  );
+  width: 100%;
+  min-height: 82vh;
+}
+
+.cont {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.imagespart,
+.detailspart,
+.cartpart {
+  margin-top: 30px;
+  width: 25%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.proImg {
+  width: 150px;
+  margin-left: 40px;
+  margin-bottom: -30px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.proImg:hover {
+  transform: scale(2.2) translateY(-5px);
+  z-index: 100 !important;
+}
+
+.proImg:nth-child(1) {
+  z-index: 5;
+}
+.proImg:nth-child(2) {
+  z-index: 4;
+}
+.proImg:nth-child(3) {
+  z-index: 3;
+}
+.proImg:nth-child(4) {
+  z-index: 2;
+}
+.proImg:nth-child(5) {
+  z-index: 1;
+}
+
+.placeholderImage {
+  color: #fc5413;
+  font-size: 20px;
+}
+
+.proNam {
+  color: #fc5413;
+}
+
+.proDis {
+  color: #fc5413;
+  font-size: 20px;
+}
+
+.data {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fc5413;
+}
+
+.cartpart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+.addButton,
+.removeButton {
+  border: none;
+  background-image: linear-gradient(
+    45deg,
+    #fc55131c 0%,
+    #13fce11f 50%,
+    #fc55131c 100%
+  );
+  color: #fc5413;
+  font-size: 17px;
+  font-weight: 500;
+  width: 60%;
+  height: 45px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+.addButton:hover,
+.removeButton:hover {
+  border: 1px solid #fc5413;
+}
+.addButton:active,
+.removeButton:active {
+  transform: scale(1.1);
+}
+@media (max-width: 768px) {
+  .cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .imagespart,
+  .detailspart,
+  .cartpart {
+    margin-top: 30px;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .imagespart {
+    display: flex;
+    flex-direction: row;
+  }
+  .proImg {
+    width: 100px;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-bottom: 5px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  .cartpart {
+    margin-bottom: 70px;
+  }
+}

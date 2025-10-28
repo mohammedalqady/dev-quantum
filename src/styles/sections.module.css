@@ -1,0 +1,156 @@
+.conta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.head {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  line-height: 29px;
+  /* font-size: 22px; */
+  color: #fc5413;
+  margin-top: 20px;
+  margin-bottom: 70px;
+}
+
+.contshildren {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 55px;
+  width: 65%;
+  height: 125px;
+}
+
+.childr {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+  width: 270px;
+  height: 55px;
+  border-radius: 12px;
+  border: 2px solid #d9d9d9;
+  text-decoration: none;
+  color: black;
+  background-color: #E8E7E7;
+}
+.childr:hover {
+  border: 2px solid #fc5413;
+  .par {
+    color: #fc5413;
+    transition: all;
+  }
+  .par6 {
+    color: #fc5413;
+    transition: all;
+  }
+  .icon {
+    color: #fc5413;
+  }
+}
+
+.icon {
+  height: 35px;
+  /* width: 35px; */
+  margin-left: 15px;
+}
+
+.icon5 {
+  height: 35px;
+  margin-left: 23px;
+}
+
+.icon6 {
+  height: 35px;
+  width: 45px;
+  margin-left: 17px;
+}
+
+.par {
+  font-family: "inter";
+  font-size: 20px;
+  font-weight: 650;
+  margin: 15px;
+}
+
+.par6 {
+  font-family: "inter";
+  font-size: 20px;
+  font-weight: 650;
+  margin: 0;
+}
+
+@media (max-width: 831px) {
+  .conta {
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+    justify-content: center;
+    align-items: center;
+  }
+
+  .head {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 700;
+    line-height: 29px;
+    font-size: 22px;
+    color: #0983f5;
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  .contshildren {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 65%;
+    height: 125px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 876px) {
+  /* .conta {
+    margin-bottom: 100px;
+  } */
+}
+
+/* @media (max-width: 768px) { */
+/* @media (min-width: 832px) and (max-width: 1600px) {
+  .conta {
+    margin: 50px auto;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+ 
+    justify-content: center;
+    align-items: center;
+  }
+
+  .head {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 700;
+    line-height: 29px;
+    font-size: 22px;
+    color: #0983f5;
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  .contshildren {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 65%;
+    height: 125px;
+  }
+} */

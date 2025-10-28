@@ -1,0 +1,25 @@
+.container {
+  /* height: 100vh; */
+  display: flex;
+  flex-direction: column;
+}
+
+.underConstr {
+  color: linear-gradient(to bottom, #0983f5 0, #2c4053 100%) !important;
+  margin: 30px auto;
+}
+
+.wrapper {
+  /* margin-top: 20px; */
+}
+
+/* @media (max-width: 877px) {
+  .container {
+    height: 75vh;
+
+  }
+
+  .wrapper {
+    margin-top: 20px;
+  }
+} */
